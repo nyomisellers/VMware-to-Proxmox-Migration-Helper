@@ -1,0 +1,10 @@
+====================================================================
+VMware to Proxmox VE Migration Helper — Changelog
+====================================================================
+
+[v1.0.0] - 2026-12-17
+---------------------
+Added:
+- Invoke-WindowsVMPrep.ps1: Automated IP/DNS backup, BitLocker check, and VirtIO driver verification.
+- import-proxmox-disk.sh: Safe CLI wrapper for Proxmox qm importdisk workflows.
+- Windows Installer (.msi), portable executable (.exe), and SHA-256 checksums.
